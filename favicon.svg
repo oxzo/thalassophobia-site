@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <!-- Sigil glyph: broken binding ring around an eye slit, in abyssal cyan. -->
+  <g fill="none" stroke="#7adcff" stroke-opacity="0.9">
+    <path d="M 23.8 5.9 A 13 13 0 1 0 27.5 10.4" stroke-width="1.7"/>
+    <path d="M 16 4 A 9.6 9.6 0 0 1 16 28 A 9.6 9.6 0 0 1 16 4 Z" stroke-width="1.1" stroke-opacity="0.55"/>
+    <line x1="16" y1="1.5" x2="16" y2="4.5" stroke-width="1.4"/>
+    <line x1="16" y1="27.5" x2="16" y2="30.5" stroke-width="1.4"/>
+    <line x1="1.5" y1="16" x2="4.5" y2="16" stroke-width="1.4"/>
+    <line x1="27.5" y1="16" x2="30.5" y2="16" stroke-width="1.4"/>
+  </g>
+  <rect x="14.9" y="10" width="2.2" height="12" rx="0.6" fill="#7adcff" fill-opacity="0.95"/>
+</svg>
